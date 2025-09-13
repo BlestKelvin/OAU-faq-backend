@@ -1,0 +1,56 @@
+[
+    {
+        "id": "financialaid-001",
+        "question": "What types of financial aid are available to students?",
+        "answer": "OAU offers various types of financial aid including scholarships, grants, work-study programs, and student loans to support students in need.",
+        "category": "Financial Aid",
+        "Keywords": "financial aid, scholarships, grants, work-study, student loans",
+        "ispopular": true
+    },
+    {
+        "id": "financialaid-002",
+        "question": "How do I apply for scholarships?",
+        "answer": "Eligible students can apply when scholarship opportunities are advertised on the OAU website, departmental notice boards, or through external bodies (e.g., Federal Scholarship Board). Applications often require proof of academic performance and financial need.",
+        "category": "Financial Aid",
+        "Keywords": "apply for scholarships, application form, required documents, proof of income, academic records",
+        "ispopular": true
+    },
+    {
+        "id": "financialaid-003",
+        "question": "How do I pay my school fees?",
+        "answer": "1. Log in to the student portal (eportal.oauife.edu.ng). 2. Go to Payment activities on the side panel, click on payment via remita. 3. Select the category you fall under for payment. 4. Click on Pay Now. 5. Generate a Remita Retrieval Reference (RRR) for your fees. 6. Pay online via card or at designated banks. 7. Print your payment slip and keep it for clearance and registration.",
+        "category": "Financial Aid",
+        "Keywords": "pay school fees, student portal, Remita Retrieval Reference, online payment, bank payment",
+        "ispopular": false
+    },
+    {
+        "id": "financialaid-004",
+        "question": "What should I do if my payment fails?",
+"answer": "• Wait 24 hours, as it may update automatically.\n• If unresolved, report at the OAU ICT Centre or your faculty’s bursary office with evidence of payment (bank teller/transaction slip).\n• For online payment issues, contact Remita support at 0700-225-6482 or email",
+        "category": "Financial Aid",
+        "Keywords": "payment failure, report issue, ICT Centre, bursary office, Remita support",
+        "ispopular": true
+    },
+    {
+        "id": "financialaid-005",
+        "question": "Can I pay school fees in installments?",
+        "answer": "OAU allows installmental payment of school fees only in the form of breaking payment into semesters instead of paying for a session.",
+        "category": "Financial Aid",
+        "Keywords": "installment payment, school fees, semesters, financial aid"
+    },
+    {
+        "id": "financialaid-006",
+        "question": "Do returning students pay the same as freshers?",
+        "answer": "Returning students generally pay lower fees than fresh students since they do not pay acceptance or development levies.",
+        "category": "Financial Aid",
+        "Keywords": "returning students, freshers, school fees, acceptance levy, development levy"
+    },
+    {
+        "id": "financialaid-007",
+        "question": "Where can I get financial support if I cannot pay my fees?",
+"answer": "Students facing financial hardship can seek support from:\n• The Dean of Student Affairs (DSA).\n• Faculty bursary offices.\n• State government bursaries or NGO scholarships.\n• Alumni donations and private sponsors when available.",
+        "category": "Financial Aid",
+        "Keywords": "financial support, Dean of Student Affairs, faculty bursary, state bursaries, NGO scholarships, alumni donations",
+        "ispopular": false
+    }
+]

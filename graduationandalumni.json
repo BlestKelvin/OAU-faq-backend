@@ -1,0 +1,68 @@
+[
+    {
+        "id": "graduation-001",
+        "question": "What are the requirements for graduation at OAU?",
+        "answer": "A student must:\n• Successfully complete all required courses in their program.\n• Earn the minimum credit units specified by their department.\n• Attain a Cumulative Grade Point Average (CGPA) of at least 1.0 (for a Pass degree).\n• Fulfill all financial obligations (fees, fines, etc.) to the university.",
+        "keywords": "graduation requirements, credit units, CGPA, financial obligations"
+    },
+    {
+        "id": "graduation-002",
+        "question": "How do I apply for graduation?",
+"answer": "Final-year students must complete the clearance process through their department and the Exams & Records Unit. This includes:\n• Returning all library books.\n• Clearing with the bursary (no outstanding fees).\n• Departmental clearance.\n• Submitting clearance forms to the Exams & Records office.",
+        "keywords": "graduation application, clearance process, library books, bursary clearance, departmental clearance"
+    },
+    {
+        "id": "graduation-003",
+        "question": "When are graduation ceremonies held?",
+        "answer": "Graduation ceremonies at OAU are typically held twice a year, usually in March and September. The exact dates are announced by the university well in advance.",
+        "keywords": "graduation ceremonies, OAU, March, September"
+    },
+    {
+        "id": "graduation-004",
+        "question": "How do I collect my degree certificate?",
+        "answer": "After clearance, degree certificates are issued by the Exams & Records Unit. Graduates must present valid ID and clearance documents to collect their certificate. Certificates are usually available shortly after convocation.",
+        "keywords": "degree certificate, collection process, valid ID, clearance documents"
+    },
+    {
+        "id": "graduation-005",
+        "question": "How do I apply for an academic transcript?",
+        "answer": "Transcripts can be requested online via the OAU transcript portal (transcript.oauife.edu.ng). Graduates must create a request, pay the required fees, and specify the recipient institution. Processing times vary depending on demand.",
+        "keywords": "academic transcript, request process, OAU transcript portal, processing times"
+    },
+    {
+        "id": "graduation-006",
+        "question": "What is the NYSC mobilization process for OAU graduates?",
+        "answer": "The Student Affairs Division compiles lists of eligible graduates and uploads them to the NYSC portal. Students must verify their details, register online, and print their NYSC call-up letter once deployed.",
+        "keywords": "NYSC mobilization, OAU graduates, Student Affairs Division, NYSC portal"
+    },
+    {
+        "id": "graduation-007",
+        "question": "Does OAU hold a convocation ceremony every year?",
+        "answer": "Yes. OAU organizes an annual convocation ceremony, usually held towards the end of the academic year, where certificates are formally awarded.",
+        "keywords": "OAU convocation, annual ceremony, certificate award"
+    },
+    {
+        "id": "graduation-008",
+        "question": "How do I join the OAU Alumni Association?",
+        "answer": "Alumni can join the OAU Alumni Association by visiting the university’s alumni office or website for registration details. Participation in events and staying updated is encouraged through social media channels.",
+        "keywords": "OAU alumni, Alumni Association, alumni events, alumni office"
+    },
+    {
+        "id": "graduation-009",
+        "question": "What benefits do OAU alumni receive?",
+        "answer": "OAU alumni benefit from networking opportunities, access to university resources, invitations to events, and potential career support through the alumni association.",
+        "keywords": "OAU alumni benefits, networking, university resources, career support"
+    },
+    {
+        "id": "graduation-010",
+        "question": "Can alumni get replacement certificates if lost?",
+        "answer": "Yes. Graduates can apply for a replacement degree certificate through the Exams & Records office. The process requires a police report, affidavit, and payment of prescribed fees.",
+        "keywords": "replacement certificate, lost certificate, Exams & Records office, police report, affidavit"
+    },
+    {
+        "id": "graduation-011",
+        "question": "How can alumni support the university?",
+        "answer": "Alumni can contribute by:\n• Donating to the university endowment fund.\n• Supporting scholarships and bursaries.\n• Offering mentorship to current students.\n• Partnering with OAU through research, innovation, and development projects.",
+        "keywords": "alumni support, university contributions, mentorship, scholarships, research partnerships"
+    }
+]

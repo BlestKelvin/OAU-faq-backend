@@ -1,0 +1,98 @@
+[
+    {
+        "id": "campuslife-001",
+        "question": "What student support services are available at OAU?",
+        "answer": "OAU offers a range of student support services including counseling, academic advising, ICT support, library access, student affairs management, and career guidance.",
+        "category": "Student Services",
+        "Keywords": "student support, counseling, academic advising, ICT support, library, career guidance",
+        "ispopular": true
+    },
+    {
+        "id": "campuslife-002",
+        "question": "Where do I go for student ID card registration or replacement?",
+        "answer": "You can go to the student affairs office for student ID card registration or replacement. They will guide you through the process and provide the necessary forms.",
+        "category": "Student Services",
+        "Keywords": "student ID card, registration, replacement, student affairs",
+        "ispopular": true
+    },
+    {
+        "id": "campuslife-003",
+        "question": "How can I access the university library resources?",
+        "answer": "The Hezekiah Oluwasanmi Library is the main library, providing textbooks, journals, e-resources, and study spaces. Students can register with their ID card to borrow materials or use online databases.",
+        "category": "Student Activities",
+        "Keywords": "library access, borrow books, online journals, study spaces",
+        "ispopular": true
+    },
+    {
+        "id": "campuslife-004",
+        "question": "Does OAU have a health service for students?",
+        "answer": "Yes, OAU has a health service for students located at the university health center. They provide medical consultations, treatment, and health education.",
+        "category": "Student Activities",
+        "Keywords": "health service, medical consultations, treatment, health education",
+        "ispopular": false
+    },
+    {
+        "id": "campuslife-005",
+        "question": "Are counseling services available for students?",
+        "answer": "Yes. The Student Affairs Division provides counseling services to assist students with academic, personal, or emotional challenges. Trained counselors and staff are available for confidential support.",
+        "category": "Student Activities",
+        "Keywords": "counseling services, mental health support, career counseling, academic guidance",
+        "ispopular": true
+    },
+    {
+        "id": "campuslife-006",
+        "question": "What recreational facilities are available on campus?",
+        "answer": "OAU offers various recreational facilities including sports complexes, gyms, swimming pools, and outdoor fields for activities like football, basketball, and athletics.",
+        "category": "Student Activities",
+        "Keywords": "recreational facilities, sports complex, gym, swimming pool, outdoor fields",
+        "ispopular": false
+    },
+    {
+        "id": "campuslife-007",
+        "question": "Where can I get ICT or portal-related help?",
+        "answer": "The ICT Centre (Computer Building) handles student portal issues, ID cards, email accounts, and technical support. Students can also lodge complaints online through the helpdesk section of the portal.",
+        "category": "Student Services",
+        "Keywords": "ICT support, student portal, technical support, helpdesk",
+        "ispopular": true
+    },
+    {
+        "id": "campuslife-008",
+        "question": "What services does the Dean of Student Affairs (DSA) office provide?",
+        "answer": "The DSA office manages student welfare, accommodation, clubs and societies registration, financial aid, bursaries, and disciplinary matters.",
+        "category": "Student Services",
+        "Keywords": "Dean of Student Affairs, student welfare, accommodation, clubs and societies, financial aid",
+        "ispopular": false
+    },
+    {
+        "id": "campuslife-009",
+        "question": "Are there services for students with disabilities?",
+        "answer": "Yes. OAU has facilities and support systems to assist students with special needs. Such students are encouraged to register with the Student Affairs Division for tailored support.",
+        "category": "Student Services",
+        "Keywords": "disability services, special needs, Student Affairs Division, support systems",
+        "ispopular": true
+    },
+    {
+        "id": "campuslife-010",
+        "question": "Does OAU provide career guidance or job placement?",
+        "answer": "Yes, the Career Services Unit offers career counseling, job placement assistance, internship opportunities, resume writing workshops, and organizes career fairs to connect students with potential employers.",
+        "category": "Student Services",
+        "Keywords": "career services, job placement, internships, resume writing, career fairs",
+        "ispopular": true
+    },
+    {
+        "id": "campuslife-011",
+        "question": "Who should I contact in case of emergencies on campus?",
+        "answer": "In case of emergencies on campus, students should contact the campus security office or the nearest emergency services. It's important to be aware of emergency procedures and contacts.",
+        "category": "Student Services",
+        "Keywords": "emergency contacts, campus security, student safety",
+        "ispopular": false
+    },
+    {
+        "id": "campuslife-012",
+        "question": "How can I get involved in student clubs and societies?",
+        "answer": "Students can get involved in various clubs and societies by registering with the Student Affairs Division. There are numerous options ranging from academic, cultural, sports, and special interest groups.",
+        "category": "Student Activities",
+        "Keywords": "student clubs, societies, registration, extracurricular activities",
+        "ispopular": true
+    }
+]   

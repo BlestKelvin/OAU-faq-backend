@@ -1,0 +1,62 @@
+[
+    {
+        "id": "Library-Research-001",
+        "question": "What is the main library at OAU?",
+        "answer": "The Hezekiah Oluwasanmi Library is the central university library. It serves undergraduate, postgraduate, and staff researchers with books, journals, electronic resources, and study spaces.",
+        "keywords": "library resources, research assistance, academic journals, study spaces"
+    },
+    {
+        "id": "Library-Research-002",
+        "question": "How do I register to use the library?",
+        "answer": "To register for library services, you need to:\n• Visit the OAU library website.\n• Click on the registration link.\n• Fill out the required information form.\n• Submit your registration and wait for confirmation.",
+        "keywords": "library registration, OAU library, student services"
+    },
+    {
+        "id": "Library-Research-003",
+        "question": "What are the library opening hours?",
+        "answer": "The main library is usually open Monday to Saturday, 8:00 AM – 10:00 PM, though hours may vary during examinations and holidays.",
+        "keywords": "library hours, OAU library, opening times"
+    },
+    {
+        "id": "Library-Research-004",
+        "question": "How many books can I borrow at once?",
+        "answer": "Undergraduate students can typically borrow up to 2–3 books at a time for a limited loan period, while postgraduate students may borrow more.",
+        "keywords": "book borrowing, loan period, undergraduate, postgraduate"
+    },
+    {
+        "id": "Library-Research-005",
+        "question": "What happens if I return a book late?",
+        "answer": "Late returns attract a fine per day until the book is returned. Students with unpaid fines may be blocked from borrowing further materials.",
+        "keywords": "borrow books, library circulation, student ID, borrowing period"
+    },
+    {
+        "id": "Library-Research-006",
+        "question": "What research support services are available?",
+        "answer": "The library offers various research support services including research consultations, workshops on research methods, citation management assistance, and access to specialized databases.",
+        "keywords": "research support, consultations, workshops, citation management"
+    },
+    {
+        "id": "Library-Research-007",
+        "question": "Are there e-resources and online journals available?",
+        "answer": "Yes, the library provides access to a wide range of electronic resources, including e-books, online journals, and databases. Students can access these resources through the library website using their student credentials.",
+        "keywords": "e-resources, online journals, databases, library website"
+    },
+    {
+        "id": "Library-Research-008",
+        "question": "Are there study spaces available in the library?",
+        "answer": "Yes, the Hezekiah Oluwasanmi Library has designated study areas including quiet zones, group study rooms, and computer labs for student use.",
+        "keywords": "study spaces, quiet zones, group study rooms"
+    },
+    {
+        "id": "Library-Research-009",
+        "question": "Can I print or photocopy materials in the library?",
+        "answer": "Yes, the library provides printing and photocopying services. Students can use the library's printers and copiers, but they may need to purchase printing credits in advance.",
+        "keywords": "printing, photocopying, library services"
+    },
+    {
+        "id": "Library-Research-010",
+        "question": "Where can I find departmental or faculty libraries?",
+        "answer": "Departmental or faculty libraries are usually located within the respective faculties or departments. You can find information about their locations and services on the OAU library website or by asking library staff.",
+        "keywords": "departmental libraries, faculty libraries, library services"
+    }
+]
